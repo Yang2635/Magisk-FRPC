@@ -1,3 +1,5 @@
+
+
 # Magisk-FRPC
 
 A Magisk module for running FRPC on Android devices.
@@ -22,7 +24,7 @@ After the module is installed, please browse and edit the frpc.ini configuration
 
 ### Features
 
-- The module supports `arm`, `arm64`, `amd64`, `x86` architecture. Automatically judge and apply the equipment instruction structure during installation.
+- The module supports `arm`, `arm64`, `x86_64`, `x86` architecture. Automatically judge and apply the equipment instruction structure during installation.
 - Use the crond command in the Busybox program carried by the module to establish the timing task detection status.
 - After the FRPC configuration file is modified, it will automatically detect and reload the configuration file.
 - Magisk module page automatically displays module status information.
